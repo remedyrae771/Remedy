@@ -3,6 +3,7 @@ import { Pressable, Text, View } from 'react-native';
 import InviteCard from '../components/InviteCard';
 import NotifyPrefs from '../components/NotifyPrefs';
 import PushCard from '../components/PushCard';
+import WidgetCard from '../components/WidgetCard';
 import { PET_KINDS, PetArt } from '../components/Pet';
 import { Button, Card, Chip, ErrorText, Input, Muted, Screen, SectionLabel, styles } from '../components/ui';
 import { formatUserDate, parseUserDate } from '../lib/dates';
@@ -109,6 +110,9 @@ export default function Settings() {
       <SectionLabel>Уведомления</SectionLabel>
       <PushCard />
       <NotifyPrefs />
+
+      <SectionLabel>Виджет на iPhone</SectionLabel>
+      <WidgetCard />
 
       <SectionLabel>Профиль</SectionLabel>
       <Card>
